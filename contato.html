@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfólio pessoal com informações, formação, projetos e contato.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <title>Contato — Portfólio</title>
+</head>
+<body>
+  <header>
+    <div class="container brand">
+      <h1>Victor Penna de C. Ramalho — Fundamentos da Programação Web</h1>
+      <nav>
+        <ul>
+          <li><a href="index.html">Sobre mim</a></li>
+          <li><a href="formacao.html">Formação</a></li>
+          <li><a href="portfolio.html">Portfólio</a></li>
+          <li><a href="contato.html" class="active">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+<main class="container">
+  <section aria-labelledby="contato">
+    <h2 id="contato">Entre em Contato</h2>
+    <!-- Formulário apenas visual (sem back-end); acessível com labels -->
+    <form action="#" method="post" aria-describedby="nota-form">
+      <label for="nome">Nome</label>
+      <input id="nome" name="nome" type="text" placeholder="Seu nome completo" required>
+
+      <label for="email">E-mail</label>
+      <input id="email" name="email" type="email" placeholder="seuemail@exemplo.com" required>
+
+      <label for="mensagem">Mensagem</label>
+      <textarea id="mensagem" name="mensagem" rows="5" placeholder="Como posso ajudar?" required></textarea>
+
+      <button type="submit" aria-label="Enviar (apenas visual)">Enviar</button>
+      <small id="nota-form">*Este formulário é ilustrativo e não envia dados.</small>
+    </form>
+  </section>
+
+</main>
+<footer>
+  <p>&copy; 2025 • @OhPenna</p>
+</footer>
+</body>
+</html>
